@@ -99,34 +99,6 @@ An interactive table enabling granular analysis with:
 <img width="1185" height="720" alt="Screenshot 2026-02-05 124927" src="https://github.com/user-attachments/assets/e648a558-77a4-43fd-b8f6-aef1635d8709" />
 
 **View Dashboard** : https://app.powerbi.com/view?r=eyJrIjoiYjM4Y2FlZTEtODU0YS00NjlhLWI4MWQtMGQ1NDdlMWRkYTk0IiwidCI6IjIxZTZlZDczLTUyMTAtNDM3OC1iNzA1LTMxM2UxMzBlODA0MyJ9
-
----
-
-## 🌐 Interactive Web Dashboard (React + Vite)
-In addition to the Power BI report, this repository now includes a **fully interactive web-based dashboard** built using **React, Vite, and Chart.js**. This web application parses the ER dataset locally and allows users to explore emergency room operations directly from their browsers with premium visuals and responsive performance.
-
-### ⚡ Key Features:
-- **KPI Dashcards**: Real-time calculation of Total Inflow, Avg. Wait Time, SLA Compliance, Admission Rate, and Patient Satisfaction.
-- **Cross-Filtering Visuals**: Interactive charts for daily flow, hourly trends, clinic referral waiting times, age group demographics, and admission statuses. Clicking on a chart segment automatically isolates that category.
-- **Interactive Details Grid**: Sortable, searchable, and paginated data table matching the original patient-level details view.
-- **Premium Interface**: A modern dark-theme glassmorphism style built with custom CSS, CSS variables, and the Google Font Outfit.
-
-### ⚙️ How to Setup & Run Locally:
-1. Ensure you have **Node.js** installed.
-2. Navigate into the web dashboard directory:
-   ```bash
-   cd web-dashboard
-   ```
-3. Install required node packages:
-   ```bash
-   npm install
-   ```
-4. Start the local development server:
-   ```bash
-   npm run dev
-   ```
-5. Open your web browser and load the URL printed in the terminal (usually `http://localhost:5173/`).
-
 ---
 
 ## 🧠 Key Insights
